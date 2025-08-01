@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Abraham Chatbot</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>Abraham Chatbot</h1>
+    <div id="chat-box" class="chat-box"></div>
+    <form id="chat-form" autocomplete="off">
+      <div id="image-preview"></div>
+      <div class="input-area-wrapper">
+        <textarea id="user-input" placeholder="Type your message..." rows="1" autocomplete="off"></textarea>
+        <div class="attach-menu-wrapper">
+          <button type="button" id="attach-btn" class="attach-btn">+</button>
+          <div id="attach-menu" class="attach-menu">
+            <button type="button" class="attach-menu-btn">
+              <span class="icon">&#128196;</span> Document
+            </button>
+            <button type="button" class="attach-menu-btn">
+              <span class="icon">&#128247;</span> Gambar
+            </button>
+            <input type="file" id="document-input" accept=".pdf,.doc,.docx,.txt,.ppt,.pptx,.xls,.xlsx,.csv" style="display:none" />
+            <input type="file" id="image-input" accept="image/*" style="display:none" />
+          </div>
+        </div>
+      </div>
+    </form>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

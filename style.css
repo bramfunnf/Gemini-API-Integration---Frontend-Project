@@ -1,0 +1,217 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.chat-box {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #fafafa;
+  margin-bottom: 10px;
+  min-height: 200px;
+  max-height: 400px;
+  overflow-y: auto;
+  padding: 16px;
+}
+
+.message {
+  max-width: 70%;
+  padding: 10px 14px;
+  border-radius: 18px;
+  margin-bottom: 8px;
+  font-size: 15px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.08);
+  word-break: break-word;
+}
+
+.message.user {
+  background-color: #dcf8c6;
+  color: #222;
+  align-self: flex-end;
+  border-bottom-right-radius: 4px;
+  border-bottom-left-radius: 18px;
+  border-top-left-radius: 18px;
+  border-top-right-radius: 18px;
+}
+
+.message.bot {
+  background-color: #fff;
+  color: #222;
+  align-self: flex-start;
+  border-bottom-left-radius: 4px;
+  border-bottom-right-radius: 18px;
+  border-top-left-radius: 18px;
+  border-top-right-radius: 18px;
+  border: 1px solid #ececec;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: stretch;
+}
+
+#image-preview {
+  display: block;
+  margin-bottom: 0;
+}
+
+.input-area-wrapper {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+}
+
+#user-input {
+  flex: 1;
+  padding: 12px 44px 40px 16px; /* bawah 40px agar tidak ketutup tombol + */
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  resize: none;
+  min-height: 38px;
+  max-height: 200px;
+  overflow-y: auto;
+  line-height: 1.5;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.attach-menu-wrapper {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  /* hilangkan width/height agar tidak mengganggu textarea */
+}
+
+.attach-btn {
+  width: 28px;
+  height: 28px;
+  border: none;
+  background: none;
+  color: #2e2e2e;              /* light grey */
+  font-size: 24px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: none;
+  padding: 0;
+  transition: color 0.2s;
+}
+
+.attach-btn:hover {
+  color: #7a7a7a;           /* biru saat hover, opsional */
+  background: none;
+}
+
+.attach-menu {
+  display: none;
+  position: absolute;
+  bottom: 40px;
+  left: 0;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  z-index: 10;
+  min-width: 140px;
+  flex-direction: column;
+  padding: 8px 10px;
+}
+
+.attach-menu-btn {
+  background: #dcf8c6;
+  color: #222;
+  border: none;
+  padding: 10px 16px 10px 36px;
+  text-align: left;
+  font-size: 15px;
+  cursor: pointer;
+  border-radius: 8px;
+  margin-bottom: 6px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  transition: background 0.2s;
+  min-width: 110px;
+}
+
+.attach-menu-btn:last-child {
+  margin-bottom: 0;
+}
+
+.attach-menu-btn .icon {
+  position: absolute;
+  left: 12px;
+  font-size: 18px;
+  margin-right: 10px;
+}
+
+.image-preview-box {
+  display: flex;
+  align-items: center;
+  background: #f0f0f0;
+  border-radius: 12px;
+  padding: 8px 12px 8px 8px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  position: relative;
+  max-width: 220px;
+  margin-bottom: 6px;
+}
+
+.image-preview-box img {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-right: 10px;
+  background: #fff;
+  border: 1px solid #e0e0e0;
+}
+
+.image-preview-info {
+  flex: 1;
+  font-size: 13px;
+  color: #333;
+  margin-right: 8px;
+  word-break: break-all;
+}
+
+.image-preview-remove {
+  background: none;
+  border: none;
+  color: #888;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 0 4px;
+  border-radius: 50%;
+  transition: background 0.2s;
+}
+.image-preview-remove:hover {
+  background: #e0e0e0;
+  color: #d00;
+}
